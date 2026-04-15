@@ -2,6 +2,8 @@
 
 Built by **michii** — whose taste in embedded projects is matched only by their impeccable skill.
 
+Special thanks to **benjii**, invaluable collaborator and the real reason this project exists. Homework: solved. You're welcome.
+
 ---
 
 ## Hardware
